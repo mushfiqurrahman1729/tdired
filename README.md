@@ -6,6 +6,22 @@ move with the arrow keys, and press one key to do something.
 You do not need to know terminal commands to use it. Read "Stay safe" and
 "Your first five minutes" before anything else.
 
+## Screenshots
+
+### Interface
+![Interface](screenshots/interface.jpg)
+
+### Bulk Editing (`wdired` mode)
+Press `C-x C-q` to open `wdired` mode (like Emacs' `dired`).
+
+![wdired mode](screenshots/wdired.jpg)
+
+### Performance (10,000 directories & 10,000 `.c` files)
+![Time to open 10000 directories and 10000 .c files](screenshots/startup-benchmark.jpg)
+
+### Memory Usage
+![Total RAM usage](screenshots/ram-usage.jpg)
+
 ## Stay safe
 
 1. **There is no undo and no trash can.** A deleted file is gone for good.
